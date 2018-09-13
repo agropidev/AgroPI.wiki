@@ -1,1 +1,1 @@
-Projeto AgroPi é um fork do Raspbian para uso Educacional nas Aulas de Big Data no Agronegócio, trazendo em seu sistema exemplos de Web Bot, Scripts de Arduino e Exemplos de Conexão MQTT junto com Node Red.
+O Projeto AgroPi é um fork do Raspbian para uso Educacional nas Aulas de Big Data no Agronegócio, trazendo em seu sistema exemplos de Web Bot, Scripts de Arduino e Exemplos de Conexão MQTT junto com Node Red.
