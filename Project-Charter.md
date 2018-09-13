@@ -36,3 +36,6 @@
       * Desenvolver um Sistema Operacional do zero.
       * Criar um sensor
       * Criar um dispositivo embarcado (Raspberry)
+
+    
+[Ver imagem do Project Charter](https://i.imgur.com/mo3jaqy.jpg)
